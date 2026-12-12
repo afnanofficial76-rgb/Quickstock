@@ -1,0 +1,9 @@
+date,sku,product_name,quantity,selling_price,is_promoted
+2026-11-01,SKU-MLK-01,Fresh Cow Milk 1L Pouch,32,64.00,0
+2026-11-01,SKU-RIC-01,Premium Basmati Rice 1kg,15,110.00,0
+2026-11-01,SKU-BIS-01,Glucose Biscuits 250g Family Pack,28,30.00,0
+2026-11-02,SKU-WTR-01,Packaged Mineral Water 1L Bottle,40,20.00,0
+2026-11-02,SKU-ATA-01,Chakki Fresh Whole Wheat Atta 5kg,9,220.00,0
+2026-11-02,SKU-OIL-01,Refined Sunflower Cooking Oil 1L,12,145.00,0
+2026-11-03,SKU-DAL-01,Unpolished Toor Dal 1kg,14,160.00,0
+2026-11-03,SKU-SGR-01,Refined Pure White Sugar 1kg,22,45.00,0

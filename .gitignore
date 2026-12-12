@@ -1,0 +1,69 @@
+# Python cache & compiled bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Testing & coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Local SQLite database files (auto-created & seeded on first run)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+inventory_system.db
+
+# Environment variables & sensitive credentials
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*secret*
+*credentials*
+
+# Temporary / one-off helper scripts, logs & backups
+update_theme.py
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.zip
+
+# macOS & IDE metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
